@@ -338,7 +338,7 @@ L'entorn de desenvolupament es prepararà mitjançant contenidors Docker per fac
 ### **9.2. Obtenció del projecte**
 
 ```
-git clone https://github.com/USUARI/natura365.git
+git clone https://github.com/yosseferrazik/natura.git
 cd natura365
 ```
 
